@@ -1,0 +1,24 @@
+{
+  "name": "tr-tts-normalize",
+  "version": "0.1.0",
+  "description": "Rewrite Turkish text for text-to-speech: numbers, dates, times, ordinals, Roman numerals, currency, units and abbreviations become words.",
+  "keywords": ["turkish", "türkçe", "tts", "text-to-speech", "text-normalization", "elevenlabs", "number-to-words", "sayıyı-yazıya"],
+  "license": "MIT",
+  "author": "Bycorekci, VEFK Media and 3ON",
+  "repository": { "type": "git", "url": "git+https://github.com/Bycorekci/tr-tts-normalize.git" },
+  "type": "module",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+  },
+  "files": ["dist"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test \"test/*.test.ts\"",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
